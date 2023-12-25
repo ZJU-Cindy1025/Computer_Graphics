@@ -1,0 +1,4 @@
+build/*
+.vscode/*
+Build_By_VS/*
+bin/*
